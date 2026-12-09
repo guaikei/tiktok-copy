@@ -6,6 +6,11 @@ summary: TikTok文案数据所需的公开数据（只读）：关键词搜索�
 description: "TikTok文案数据只读技能：关键词搜视频、博主作品、视频评论，输出 JSON，不登录不发布。触发词：TikTok、tiktok、抖音国际版、TikTok搜索、TikTok评论、TikTok博主。用户要查 TikTok 视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.5
+display_name: "TikTok文案数据｜文案字段·内容描述·标签引用·按需取回"
+display_name_en: "TikTok Copy"
+description_zh: "TikTok文案数据只读技能：给关键词或链接取回TikTok公开视频和评论，输出多语言结构化 JSON，不登录不发布，返回接口当次快照。核心是文案维度——关键词搜索按 --keyword 返回视频列表，含 desc 文案、music_title 音乐标题、tags 标签等字段（点赞、播放、评论为数字，--sort 1 最多点赞、0 相关度，无按最新发布排序），支持 --time 筛选；按主页链接或 sec_uid 用 post-cli 取博主作品（无粉丝总数对象，--sort 0 最新/1 最热）；按视频链接用 comment-cli 取评论文本。适用于整理内容描述与标签引用、选题洞察、竞品监控、KOL 筛选、评论舆情。本技能无视频详情命令、不下载视频，视频链接只能拉评论。需配置 GUAIKEI_API_TOKEN；包月单次上限搜索/作品 30、评论 40，超限返回 PLAN_LIMIT（勿同参重试），按量最多 10000 条。仅公开数据，不采私信与非公开联系方式，不自动更新。触发词：TikTok文案数据、TikTok文案提取、tiktok copy、tiktok caption。"
+description_en: "Read-only TikTok copy-data skill: retrieve public videos and comments by keyword or link as multilingual structured JSON, no login or posting; results are a snapshot at query time. Focused on captions: keyword search via --keyword returns a video list with desc, music_title and tags fields (likes, views, comments are numbers; --sort 1 most-liked, 0 relevance, no newest-first sort), with --time filters; post-cli fetches creator posts by profile URL or sec_uid (no follower-total object; --sort 0 newest, 1 most-liked); comment-cli fetches comments by video URL. Use it to organize descriptions and tag references, topic research, competitor monitoring, KOL screening and comment analysis. No video-detail command and no video download; a video URL only fetches comments. Requires GUAIKEI_API_TOKEN. Monthly caps: search/posts 30, comments 40; exceeding returns PLAN_LIMIT (do not retry). Up to 10000 items pay-as-you-go. Public data only; no private messages or contacts, no auto-refresh."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
